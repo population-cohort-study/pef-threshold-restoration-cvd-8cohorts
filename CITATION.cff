@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use it in your research."
+type: software
+title: "Peak expiratory flow, two-wave threshold restoration, and trajectories around first reported cardiovascular disease: pooled analysis of eight international cohorts"
+authors:
+  - family-names: "Yang"
+    given-names: "Lunwei"
+    affiliation: "Department of Traditional Chinese Medicine, Children's Hospital of Chongqing Medical University, National Clinical Research Center for Children and Adolescents' Health and Diseases, Ministry of Education Key Laboratory of Child Development and Disorders, Chongqing, China."
+    email: "yanglunwei@hospital.cqmu.edu.cn"
+  - family-names: "Huang"
+    given-names: "Fengyan"
+    affiliation: "The Second Clinical College of Guangzhou University of Chinese Medicine, Guangzhou, China."
+    email: "609910956@qq.com"
+  - family-names: "Zeng"
+    given-names: "Chuning"
+    affiliation: "The First Clinical College of Guangzhou University of Chinese Medicine, Guangzhou, China."
+    email: "20239120009@stu.gzucm.edu.cn"
+  - family-names: "Zhong"
+    given-names: "Xiaoying"
+    affiliation: "Department of Internal Medicine, Chongqing Nanan District Traditional Chinese and Western Medicine Hospital, Chongqing 400061, China."
+    email: "zhongxy119@163.com"
+repository-code: "https://github.com/population-cohort-study/pef-threshold-restoration-cvd-8cohorts"
+license: MIT
